@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>薪酬报表计算</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f5f6fa;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+width:400px;
+text-align:center;
+}
+
+input{
+width:80%;
+padding:10px;
+margin-top:10px;
+font-size:16px;
+}
+
+button{
+margin-top:15px;
+padding:10px 20px;
+font-size:16px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+font-size:20px;
+color:#333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>薪酬报表计算</h2>
+
+<p>请输入薪酬数字</p>
+
+<input id="salaryInput" type="number" placeholder="输入数字">
+
+<br>
+
+<button onclick="calculate()">计算</button>
+
+<div class="result">
+
+结果：
+
+<span id="result"></span>
+
+</div>
+
+</div>
+
+<script>
+
+function calculate(){
+
+let value = document.getElementById("salaryInput").value;
+
+let result = Number(value) + 1;
+
+document.getElementById("result").innerText = result;
+
+}
+
+</script>
+
+</body>
+
+</html>
